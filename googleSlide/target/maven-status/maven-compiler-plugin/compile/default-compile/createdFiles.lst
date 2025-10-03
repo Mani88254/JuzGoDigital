@@ -1,0 +1,4 @@
+com\juzgodigital\googleSlide\Model\SlideModel.class
+com\juzgodigital\googleSlide\poi\FontSizeReader.class
+com\juzgodigital\googleSlide\FormulaApplication.class
+com\juzgodigital\googleSlide\util\SlideResizerFormula.class
